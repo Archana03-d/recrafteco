@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ReCraft Eco Creations</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    background: #f4f7f3;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    width: 100%;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    z-index: 1000;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2e7d32;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 64px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.hero p {
+    font-size: 22px;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+.hero-buttons a {
+    margin: 8px;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #66BB6A;
+    color: white;
+}
+
+.secondary-btn {
+    border: 2px solid white;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #43A047;
+    transform: scale(1.05);
+}
+
+.secondary-btn:hover {
+    background: white;
+    color: #2e7d32;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 20px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+}
+
+section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* DARK SECTION */
+.dark {
+    background: #2e7d32;
+    color: white;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    margin: 15px;
+    padding: 25px;
+    width: 260px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+}
+
+/* GALLERY */
+.gallery img {
+    width: 260px;
+    margin: 12px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* FLOAT BUTTON */
+.float-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #4CAF50;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    background: #1b5e20;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+<div class="hero">
+    <div>
+        <h1>ReCraft Eco Creations</h1>
+        <p>Transforming Waste into Beautiful, Useful Creations 🌱</p>
+
+        <div class="hero-buttons">
+            <a href="#contact" class="primary-btn">Get Started</a>
+            <a href="#features" class="secondary-btn">Explore</a>
+        </div>
+    </div>
+</div>
+<nav>
+    <div><strong>ReCraft</strong></div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section id="about">
+    <h2>♻️ About Us</h2>
+    <p>We transform waste into eco-friendly products.</p>
+</section>
+
+<section class="dark">
+    <h2>🚨 The Problem</h2>
+    <p>Waste is damaging our environment.</p>
+</section>
+
+<section>
+    <h2>💡 Our Solution</h2>
+    <p>We upcycle waste into useful and stylish products.</p>
+</section>
+
+<section id="features">
+    <h2>🌟 Features</h2>
+    <div class="cards">
+        <div class="card">Eco-Friendly ♻️</div>
+        <div class="card">Creative 🎨</div>
+        <div class="card">Affordable 💰</div>
+        <div class="card">Custom ✨</div>
+    </div>
+</section>
+
+<section>
+    <h2>🛍️ Products</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+    </div>
+</section>
+
+<section class="dark">
+    <h2>🌍 Join Us</h2>
+    <p>Choose sustainability. Choose ReCraft.</p>
+</section>
+
+<section id="contact">
+    <h2>📞 Contact</h2>
+    <p>Email: recrafteco@gmail.com</p>
+    <p>Instagram: @recrafteco</p>
+</section>
+
+<footer>
+    <p>© 2026 ReCraft Eco Creations</p>
+</footer>
+
+<a href="#contact" class="float-btn">↑</a>
+
+<script>
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+    sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if(top < window.innerHeight - 100){
+            sec.classList.add("show");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
